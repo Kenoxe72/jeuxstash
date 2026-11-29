@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-28",
-  "sourcesCount": 19,
+  "date": "2026-11-29",
+  "sourcesCount": 18,
   "matchedTrending": [
     {
       "name": "Cyberpunk 2077",
-      "rank": 1,
+      "rank": 5,
       "sources": [
         "steam:top_sellers"
       ],
@@ -12,7 +12,7 @@
     },
     {
       "name": "Baldur's Gate 3",
-      "rank": 7,
+      "rank": 8,
       "sources": [
         "steam:top_sellers"
       ],
@@ -25,107 +25,99 @@
         "steam:top_sellers"
       ],
       "steam": 1174180
-    },
-    {
-      "name": "GTA V Enhanced",
-      "rank": 10,
-      "sources": [
-        "steam:top_sellers"
-      ],
-      "steam": 3240220
     }
   ],
   "missingCandidates": [
     {
-      "name": "Cyberpunk 2077 : Édition Ultime",
-      "source": "steam:top_sellers",
-      "rank": 2,
-      "price": 33.1,
-      "steam": 32470
-    },
-    {
       "name": "Warhammer 40,000: Dawn of War IV Commander Edition",
       "source": "steam:top_sellers",
-      "rank": 3,
+      "rank": 1,
       "price": 80.99,
       "steam": 1624417
     },
     {
-      "name": "Cyberpunk 2077: Phantom Liberty",
-      "source": "steam:top_sellers",
-      "rank": 4,
-      "price": 17.99,
-      "steam": 2138330
-    },
-    {
       "name": "Steam Deck",
       "source": "steam:top_sellers",
-      "rank": 5,
+      "rank": 2,
       "price": 419.0,
       "steam": 1675200
     },
     {
+      "name": "Cyberpunk 2077 : Édition Ultime",
+      "source": "steam:top_sellers",
+      "rank": 6,
+      "price": 33.1,
+      "steam": 32470
+    },
+    {
+      "name": "Cyberpunk 2077: Phantom Liberty",
+      "source": "steam:top_sellers",
+      "rank": 7,
+      "price": 17.99,
+      "steam": 2138330
+    },
+    {
       "name": "007 First Light",
       "source": "steam:top_sellers",
-      "rank": 8,
+      "rank": 10,
       "price": 34.99,
       "steam": 3768760
     },
     {
-      "name": "I'd Choose the Bear",
-      "source": "steam:coming_soon",
-      "rank": 21,
-      "price": null,
-      "steam": 5599530
-    },
-    {
-      "name": "ANU: Tablets of Thoth",
-      "source": "steam:coming_soon",
-      "rank": 22,
-      "price": null,
-      "steam": 4259950
-    },
-    {
-      "name": "D.U.B.B.I.O",
-      "source": "steam:coming_soon",
-      "rank": 23,
-      "price": null,
-      "steam": 5555790
-    },
-    {
-      "name": "Arcane Abyss",
-      "source": "steam:coming_soon",
-      "rank": 24,
-      "price": null,
-      "steam": 4966990
-    },
-    {
-      "name": "Sakura Arms ~Radiant Duels~ Characters \"Another\" Form",
-      "source": "steam:coming_soon",
-      "rank": 26,
-      "price": null,
-      "steam": 3543160
-    },
-    {
       "name": "EMP_Forward! Ed's Massage Parlor!",
       "source": "steam:coming_soon",
-      "rank": 28,
+      "rank": 23,
       "price": null,
       "steam": 5563870
     },
     {
       "name": "WHATEVERIA: GIRL STEEL",
       "source": "steam:coming_soon",
-      "rank": 29,
+      "rank": 24,
       "price": null,
       "steam": 5366140
     },
     {
       "name": "Fullower",
       "source": "steam:coming_soon",
-      "rank": 30,
+      "rank": 25,
       "price": null,
       "steam": 5599600
+    },
+    {
+      "name": "Taiikooz War",
+      "source": "steam:coming_soon",
+      "rank": 26,
+      "price": null,
+      "steam": 4735920
+    },
+    {
+      "name": "Orion Blue",
+      "source": "steam:coming_soon",
+      "rank": 27,
+      "price": null,
+      "steam": 4264000
+    },
+    {
+      "name": "Winx Club - Moonlight Quest",
+      "source": "steam:coming_soon",
+      "rank": 28,
+      "price": null,
+      "steam": 5189950
+    },
+    {
+      "name": "Winx Club - Moonlight Quest: Bloom Cardix Transformation Skin",
+      "source": "steam:coming_soon",
+      "rank": 29,
+      "price": null,
+      "steam": 5534070
+    },
+    {
+      "name": "Caster Crew",
+      "source": "steam:coming_soon",
+      "rank": 30,
+      "price": null,
+      "steam": 4136150
     }
   ],
   "chronicOos": []
