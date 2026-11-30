@@ -1,30 +1,54 @@
 {
-  "date": "2026-11-29",
-  "sourcesCount": 18,
+  "date": "2026-11-30",
+  "sourcesCount": 20,
   "matchedTrending": [
     {
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "rank": 2,
+      "sources": [
+        "steam:top_sellers"
+      ],
+      "steam": null
+    },
+    {
       "name": "Cyberpunk 2077",
-      "rank": 5,
+      "rank": 3,
       "sources": [
         "steam:top_sellers"
       ],
       "steam": 1091500
     },
     {
-      "name": "Baldur's Gate 3",
+      "name": "Call of Duty: Modern Warfare 4",
+      "rank": 6,
+      "sources": [
+        "steam:top_sellers"
+      ],
+      "steam": null
+    },
+    {
+      "name": "Red Dead Redemption 2",
       "rank": 8,
+      "sources": [
+        "steam:top_sellers"
+      ],
+      "steam": 1174180
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "rank": 9,
       "sources": [
         "steam:top_sellers"
       ],
       "steam": 1086940
     },
     {
-      "name": "Red Dead Redemption 2",
-      "rank": 9,
+      "name": "EA Sports FC 27",
+      "rank": 10,
       "sources": [
         "steam:top_sellers"
       ],
-      "steam": 1174180
+      "steam": null
     }
   ],
   "missingCandidates": [
@@ -36,16 +60,16 @@
       "steam": 1624417
     },
     {
-      "name": "Steam Deck",
+      "name": "Steam Machine",
       "source": "steam:top_sellers",
-      "rank": 2,
-      "price": 419.0,
-      "steam": 1675200
+      "rank": 4,
+      "price": 1039.0,
+      "steam": 4165910
     },
     {
       "name": "Cyberpunk 2077 : Édition Ultime",
       "source": "steam:top_sellers",
-      "rank": 6,
+      "rank": 5,
       "price": 33.1,
       "steam": 32470
     },
@@ -57,67 +81,74 @@
       "steam": 2138330
     },
     {
-      "name": "007 First Light",
-      "source": "steam:top_sellers",
-      "rank": 10,
-      "price": 34.99,
-      "steam": 3768760
+      "name": "PhotoLoop",
+      "source": "steam:coming_soon",
+      "rank": 21,
+      "price": null,
+      "steam": 4246560
     },
     {
-      "name": "EMP_Forward! Ed's Massage Parlor!",
+      "name": "What Was Lost",
+      "source": "steam:coming_soon",
+      "rank": 22,
+      "price": null,
+      "steam": 4636810
+    },
+    {
+      "name": "Home Alone The Invasion PART I Prologue",
       "source": "steam:coming_soon",
       "rank": 23,
       "price": null,
-      "steam": 5563870
+      "steam": 5605660
     },
     {
-      "name": "WHATEVERIA: GIRL STEEL",
+      "name": "Luma Orb",
       "source": "steam:coming_soon",
       "rank": 24,
       "price": null,
-      "steam": 5366140
+      "steam": 5411420
     },
     {
-      "name": "Fullower",
+      "name": "Dicebound",
       "source": "steam:coming_soon",
       "rank": 25,
-      "price": null,
-      "steam": 5599600
+      "price": 4.89,
+      "steam": 5321090
     },
     {
-      "name": "Taiikooz War",
+      "name": "After closing",
       "source": "steam:coming_soon",
       "rank": 26,
       "price": null,
-      "steam": 4735920
+      "steam": 5236520
     },
     {
-      "name": "Orion Blue",
+      "name": "Baseball (Challenge Mode Edition) - Breakthrough Gaming Arcade",
       "source": "steam:coming_soon",
       "rank": 27,
       "price": null,
-      "steam": 4264000
+      "steam": 4350540
     },
     {
-      "name": "Winx Club - Moonlight Quest",
+      "name": "STILL BOUND",
       "source": "steam:coming_soon",
       "rank": 28,
       "price": null,
-      "steam": 5189950
+      "steam": 4448570
     },
     {
-      "name": "Winx Club - Moonlight Quest: Bloom Cardix Transformation Skin",
+      "name": "Haunted House Hellshift",
       "source": "steam:coming_soon",
       "rank": 29,
       "price": null,
-      "steam": 5534070
+      "steam": 5094290
     },
     {
-      "name": "Caster Crew",
+      "name": "Sort of Paradise",
       "source": "steam:coming_soon",
       "rank": 30,
       "price": null,
-      "steam": 4136150
+      "steam": 5409420
     }
   ],
   "chronicOos": []
