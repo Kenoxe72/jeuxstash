@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "sourcesCount": 20,
+  "date": "2026-12-02",
+  "sourcesCount": 17,
   "matchedTrending": [
     {
       "name": "Warhammer 40,000: Dawn of War IV",
@@ -12,43 +12,11 @@
     },
     {
       "name": "Cyberpunk 2077",
-      "rank": 3,
-      "sources": [
-        "steam:top_sellers"
-      ],
-      "steam": 1091500
-    },
-    {
-      "name": "Call of Duty: Modern Warfare 4",
       "rank": 6,
       "sources": [
         "steam:top_sellers"
       ],
-      "steam": null
-    },
-    {
-      "name": "Red Dead Redemption 2",
-      "rank": 8,
-      "sources": [
-        "steam:top_sellers"
-      ],
-      "steam": 1174180
-    },
-    {
-      "name": "Baldur's Gate 3",
-      "rank": 9,
-      "sources": [
-        "steam:top_sellers"
-      ],
-      "steam": 1086940
-    },
-    {
-      "name": "EA Sports FC 27",
-      "rank": 10,
-      "sources": [
-        "steam:top_sellers"
-      ],
-      "steam": null
+      "steam": 1091500
     }
   ],
   "missingCandidates": [
@@ -60,95 +28,88 @@
       "steam": 1624417
     },
     {
-      "name": "Steam Machine",
+      "name": "Steam Deck",
       "source": "steam:top_sellers",
-      "rank": 4,
-      "price": 1039.0,
-      "steam": 4165910
+      "rank": 3,
+      "price": 419.0,
+      "steam": 1675200
     },
     {
       "name": "Cyberpunk 2077 : Édition Ultime",
       "source": "steam:top_sellers",
-      "rank": 5,
+      "rank": 7,
       "price": 33.1,
       "steam": 32470
     },
     {
       "name": "Cyberpunk 2077: Phantom Liberty",
       "source": "steam:top_sellers",
-      "rank": 7,
+      "rank": 8,
       "price": 17.99,
       "steam": 2138330
     },
     {
-      "name": "PhotoLoop",
+      "name": "Steam Machine",
+      "source": "steam:top_sellers",
+      "rank": 9,
+      "price": 1039.0,
+      "steam": 4165910
+    },
+    {
+      "name": "OUTLIER",
       "source": "steam:coming_soon",
       "rank": 21,
       "price": null,
-      "steam": 4246560
+      "steam": 5207980
     },
     {
-      "name": "What Was Lost",
-      "source": "steam:coming_soon",
-      "rank": 22,
-      "price": null,
-      "steam": 4636810
-    },
-    {
-      "name": "Home Alone The Invasion PART I Prologue",
+      "name": "SLICKWAVE",
       "source": "steam:coming_soon",
       "rank": 23,
       "price": null,
-      "steam": 5605660
+      "steam": 5097110
     },
     {
-      "name": "Luma Orb",
-      "source": "steam:coming_soon",
-      "rank": 24,
-      "price": null,
-      "steam": 5411420
-    },
-    {
-      "name": "Dicebound",
+      "name": "Tetrush",
       "source": "steam:coming_soon",
       "rank": 25,
-      "price": 4.89,
-      "steam": 5321090
+      "price": null,
+      "steam": 4679710
     },
     {
-      "name": "After closing",
+      "name": "Ship or Burn! Coop express",
       "source": "steam:coming_soon",
       "rank": 26,
       "price": null,
-      "steam": 5236520
+      "steam": 4595980
     },
     {
-      "name": "Baseball (Challenge Mode Edition) - Breakthrough Gaming Arcade",
+      "name": "Augment Mahjong",
       "source": "steam:coming_soon",
       "rank": 27,
       "price": null,
-      "steam": 4350540
+      "steam": 5104790
     },
     {
-      "name": "STILL BOUND",
+      "name": "The BridgeMancer",
       "source": "steam:coming_soon",
       "rank": 28,
       "price": null,
-      "steam": 4448570
+      "steam": 1375140
     },
     {
-      "name": "Haunted House Hellshift",
+      "name": "Resortful Demo",
       "source": "steam:coming_soon",
       "rank": 29,
       "price": null,
-      "steam": 5094290
+      "steam": 5485090
     },
     {
-      "name": "Sort of Paradise",
+      "name": "AIRSKIPPER",
       "source": "steam:coming_soon",
       "rank": 30,
       "price": null,
-      "steam": 5409420
+      "steam": 4731440
     }
   ],
   "chronicOos": []
