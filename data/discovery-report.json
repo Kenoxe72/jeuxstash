@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-02",
-  "sourcesCount": 17,
+  "date": "2026-12-03",
+  "sourcesCount": 18,
   "matchedTrending": [
     {
       "name": "Warhammer 40,000: Dawn of War IV",
-      "rank": 2,
+      "rank": 1,
       "sources": [
         "steam:top_sellers"
       ],
@@ -12,104 +12,126 @@
     },
     {
       "name": "Cyberpunk 2077",
-      "rank": 6,
+      "rank": 7,
       "sources": [
         "steam:top_sellers"
       ],
       "steam": 1091500
+    },
+    {
+      "name": "EA Sports FC 27",
+      "rank": 9,
+      "sources": [
+        "steam:top_sellers"
+      ],
+      "steam": null
     }
   ],
   "missingCandidates": [
     {
       "name": "Warhammer 40,000: Dawn of War IV Commander Edition",
       "source": "steam:top_sellers",
-      "rank": 1,
+      "rank": 2,
       "price": 80.99,
       "steam": 1624417
     },
     {
-      "name": "Steam Deck",
-      "source": "steam:top_sellers",
-      "rank": 3,
-      "price": 419.0,
-      "steam": 1675200
-    },
-    {
-      "name": "Cyberpunk 2077 : Édition Ultime",
-      "source": "steam:top_sellers",
-      "rank": 7,
-      "price": 33.1,
-      "steam": 32470
-    },
-    {
-      "name": "Cyberpunk 2077: Phantom Liberty",
-      "source": "steam:top_sellers",
-      "rank": 8,
-      "price": 17.99,
-      "steam": 2138330
-    },
-    {
       "name": "Steam Machine",
       "source": "steam:top_sellers",
-      "rank": 9,
+      "rank": 3,
       "price": 1039.0,
       "steam": 4165910
     },
     {
-      "name": "OUTLIER",
+      "name": "Rayman Legends Retold",
+      "source": "steam:top_sellers",
+      "rank": 5,
+      "price": 39.99,
+      "steam": 4084710
+    },
+    {
+      "name": "Cyberpunk 2077 : Édition Ultime",
+      "source": "steam:top_sellers",
+      "rank": 8,
+      "price": 33.1,
+      "steam": 32470
+    },
+    {
+      "name": "Barotrauma - Home & Harbor Expansion",
+      "source": "steam:top_sellers",
+      "rank": 10,
+      "price": 17.99,
+      "steam": 3714450
+    },
+    {
+      "name": "King of Windows Demo",
       "source": "steam:coming_soon",
       "rank": 21,
       "price": null,
-      "steam": 5207980
+      "steam": 5799020
     },
     {
-      "name": "SLICKWAVE",
+      "name": "MANIC MINER",
+      "source": "steam:coming_soon",
+      "rank": 22,
+      "price": null,
+      "steam": 4921770
+    },
+    {
+      "name": "Christmas Wonderland 17: Collector's Edition",
       "source": "steam:coming_soon",
       "rank": 23,
       "price": null,
-      "steam": 5097110
+      "steam": 5644180
     },
     {
-      "name": "Tetrush",
+      "name": "Waltz and Jam",
+      "source": "steam:coming_soon",
+      "rank": 24,
+      "price": null,
+      "steam": 2686570
+    },
+    {
+      "name": "Plink Lab",
       "source": "steam:coming_soon",
       "rank": 25,
       "price": null,
-      "steam": 4679710
+      "steam": 4614970
     },
     {
-      "name": "Ship or Burn! Coop express",
+      "name": "Bring It",
       "source": "steam:coming_soon",
       "rank": 26,
       "price": null,
-      "steam": 4595980
+      "steam": 4146080
     },
     {
-      "name": "Augment Mahjong",
+      "name": "Water is Heavy",
       "source": "steam:coming_soon",
       "rank": 27,
       "price": null,
-      "steam": 5104790
+      "steam": 4145180
     },
     {
-      "name": "The BridgeMancer",
+      "name": "Mine of despair",
       "source": "steam:coming_soon",
       "rank": 28,
       "price": null,
-      "steam": 1375140
+      "steam": 3316080
     },
     {
-      "name": "Resortful Demo",
+      "name": "QuickDeck",
       "source": "steam:coming_soon",
       "rank": 29,
       "price": null,
-      "steam": 5485090
+      "steam": 5395470
     },
     {
-      "name": "AIRSKIPPER",
+      "name": "Boom des Drapeaux ! Chroniques",
       "source": "steam:coming_soon",
       "rank": 30,
       "price": null,
-      "steam": 4731440
+      "steam": 5608020
     }
   ],
   "chronicOos": []
