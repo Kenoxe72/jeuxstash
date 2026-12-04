@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "sourcesCount": 18,
   "matchedTrending": [
     {
@@ -12,126 +12,125 @@
     },
     {
       "name": "Cyberpunk 2077",
-      "rank": 7,
-      "sources": [
-        "steam:top_sellers"
-      ],
-      "steam": 1091500
-    },
-    {
-      "name": "EA Sports FC 27",
       "rank": 9,
       "sources": [
         "steam:top_sellers"
       ],
-      "steam": null
+      "steam": 1091500
     }
   ],
   "missingCandidates": [
     {
-      "name": "Warhammer 40,000: Dawn of War IV Commander Edition",
+      "name": "Dirt Town",
       "source": "steam:top_sellers",
       "rank": 2,
-      "price": 80.99,
-      "steam": 1624417
-    },
-    {
-      "name": "Steam Machine",
-      "source": "steam:top_sellers",
-      "rank": 3,
-      "price": 1039.0,
-      "steam": 4165910
+      "price": 19.59,
+      "steam": 5275590
     },
     {
       "name": "Rayman Legends Retold",
       "source": "steam:top_sellers",
-      "rank": 5,
+      "rank": 3,
       "price": 39.99,
       "steam": 4084710
     },
     {
+      "name": "Steam Machine",
+      "source": "steam:top_sellers",
+      "rank": 4,
+      "price": 1039.0,
+      "steam": 4165910
+    },
+    {
+      "name": "HUNGER",
+      "source": "steam:top_sellers",
+      "rank": 6,
+      "price": 35.95,
+      "steam": 1752080
+    },
+    {
+      "name": "Steam Deck",
+      "source": "steam:top_sellers",
+      "rank": 7,
+      "price": 419.0,
+      "steam": 1675200
+    },
+    {
       "name": "Cyberpunk 2077 : Édition Ultime",
       "source": "steam:top_sellers",
-      "rank": 8,
+      "rank": 10,
       "price": 33.1,
       "steam": 32470
     },
     {
-      "name": "Barotrauma - Home & Harbor Expansion",
-      "source": "steam:top_sellers",
-      "rank": 10,
-      "price": 17.99,
-      "steam": 3714450
-    },
-    {
-      "name": "King of Windows Demo",
+      "name": "Venture Pals",
       "source": "steam:coming_soon",
       "rank": 21,
-      "price": null,
-      "steam": 5799020
+      "price": 4.24,
+      "steam": 4141410
     },
     {
-      "name": "MANIC MINER",
+      "name": "STARCULT Night Twisted Age",
       "source": "steam:coming_soon",
       "rank": 22,
       "price": null,
-      "steam": 4921770
+      "steam": 4517570
     },
     {
-      "name": "Christmas Wonderland 17: Collector's Edition",
+      "name": "STARCULT Night Twisted Age - Digital Artbook",
       "source": "steam:coming_soon",
       "rank": 23,
       "price": null,
-      "steam": 5644180
+      "steam": 5695970
     },
     {
-      "name": "Waltz and Jam",
+      "name": "Lizard Simulator",
       "source": "steam:coming_soon",
       "rank": 24,
       "price": null,
-      "steam": 2686570
+      "steam": 4607810
     },
     {
-      "name": "Plink Lab",
+      "name": "veadotube",
       "source": "steam:coming_soon",
       "rank": 25,
       "price": null,
-      "steam": 4614970
+      "steam": 4544470
     },
     {
-      "name": "Bring It",
+      "name": "Heidi's Legacy: Mountains Calling",
       "source": "steam:coming_soon",
       "rank": 26,
       "price": null,
-      "steam": 4146080
+      "steam": 3589430
     },
     {
-      "name": "Water is Heavy",
+      "name": "Gemheart Valley",
       "source": "steam:coming_soon",
       "rank": 27,
       "price": null,
-      "steam": 4145180
+      "steam": 5390180
     },
     {
-      "name": "Mine of despair",
+      "name": "Guild Adventures",
       "source": "steam:coming_soon",
       "rank": 28,
       "price": null,
-      "steam": 3316080
+      "steam": 5390930
     },
     {
-      "name": "QuickDeck",
+      "name": "Murder Sudoku: The Brinkhaven Cases",
       "source": "steam:coming_soon",
       "rank": 29,
       "price": null,
-      "steam": 5395470
+      "steam": 5550610
     },
     {
-      "name": "Boom des Drapeaux ! Chroniques",
+      "name": "Football Story Supporter Pack",
       "source": "steam:coming_soon",
       "rank": 30,
       "price": null,
-      "steam": 5608020
+      "steam": 5611550
     }
   ],
   "chronicOos": []
