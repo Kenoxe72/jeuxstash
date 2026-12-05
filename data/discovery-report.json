@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "sourcesCount": 18,
+  "date": "2026-12-05",
+  "sourcesCount": 17,
   "matchedTrending": [
     {
       "name": "Warhammer 40,000: Dawn of War IV",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Cyberpunk 2077",
-      "rank": 9,
+      "rank": 7,
       "sources": [
         "steam:top_sellers"
       ],
@@ -28,109 +28,102 @@
       "steam": 5275590
     },
     {
-      "name": "Rayman Legends Retold",
+      "name": "Steam Deck",
       "source": "steam:top_sellers",
       "rank": 3,
+      "price": 419.0,
+      "steam": 1675200
+    },
+    {
+      "name": "Rayman Legends Retold",
+      "source": "steam:top_sellers",
+      "rank": 6,
       "price": 39.99,
       "steam": 4084710
     },
     {
       "name": "Steam Machine",
       "source": "steam:top_sellers",
-      "rank": 4,
+      "rank": 8,
       "price": 1039.0,
       "steam": 4165910
     },
     {
       "name": "HUNGER",
       "source": "steam:top_sellers",
-      "rank": 6,
+      "rank": 10,
       "price": 35.95,
       "steam": 1752080
     },
     {
-      "name": "Steam Deck",
-      "source": "steam:top_sellers",
-      "rank": 7,
-      "price": 419.0,
-      "steam": 1675200
-    },
-    {
-      "name": "Cyberpunk 2077 : Édition Ultime",
-      "source": "steam:top_sellers",
-      "rank": 10,
-      "price": 33.1,
-      "steam": 32470
-    },
-    {
-      "name": "Venture Pals",
+      "name": "Tiny Bookshop - Arts and Crafts",
       "source": "steam:coming_soon",
       "rank": 21,
-      "price": 4.24,
-      "steam": 4141410
+      "price": null,
+      "steam": 5060390
     },
     {
-      "name": "STARCULT Night Twisted Age",
+      "name": "Heroes of the Forgotten Land",
       "source": "steam:coming_soon",
       "rank": 22,
       "price": null,
-      "steam": 4517570
+      "steam": 5581480
     },
     {
-      "name": "STARCULT Night Twisted Age - Digital Artbook",
+      "name": "Nuria's Redemption",
       "source": "steam:coming_soon",
       "rank": 23,
       "price": null,
-      "steam": 5695970
+      "steam": 3369720
     },
     {
-      "name": "Lizard Simulator",
+      "name": "Stock Den",
       "source": "steam:coming_soon",
       "rank": 24,
       "price": null,
-      "steam": 4607810
+      "steam": 5459660
     },
     {
-      "name": "veadotube",
+      "name": "ONE MILLION CUBES",
       "source": "steam:coming_soon",
       "rank": 25,
       "price": null,
-      "steam": 4544470
+      "steam": 5532670
     },
     {
-      "name": "Heidi's Legacy: Mountains Calling",
+      "name": "3D Printing Store Simulator",
       "source": "steam:coming_soon",
       "rank": 26,
       "price": null,
-      "steam": 3589430
+      "steam": 5353020
     },
     {
-      "name": "Gemheart Valley",
+      "name": "Beeline",
       "source": "steam:coming_soon",
       "rank": 27,
       "price": null,
-      "steam": 5390180
+      "steam": 4502760
     },
     {
-      "name": "Guild Adventures",
+      "name": "Oomi’s Nook",
       "source": "steam:coming_soon",
       "rank": 28,
       "price": null,
-      "steam": 5390930
+      "steam": 4164330
     },
     {
-      "name": "Murder Sudoku: The Brinkhaven Cases",
+      "name": "THE WOLF OF TENGRI",
       "source": "steam:coming_soon",
       "rank": 29,
       "price": null,
-      "steam": 5550610
+      "steam": 4936590
     },
     {
-      "name": "Football Story Supporter Pack",
+      "name": "Goblin Must Clean",
       "source": "steam:coming_soon",
       "rank": 30,
       "price": null,
-      "steam": 5611550
+      "steam": 5524610
     }
   ],
   "chronicOos": []
