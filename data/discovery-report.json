@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "sourcesCount": 17,
+  "date": "2026-12-06",
+  "sourcesCount": 18,
   "matchedTrending": [
     {
       "name": "Warhammer 40,000: Dawn of War IV",
@@ -12,41 +12,49 @@
     },
     {
       "name": "Cyberpunk 2077",
-      "rank": 7,
+      "rank": 6,
       "sources": [
         "steam:top_sellers"
       ],
       "steam": 1091500
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "rank": 8,
+      "sources": [
+        "steam:top_sellers"
+      ],
+      "steam": 1174180
     }
   ],
   "missingCandidates": [
     {
-      "name": "Dirt Town",
-      "source": "steam:top_sellers",
-      "rank": 2,
-      "price": 19.59,
-      "steam": 5275590
-    },
-    {
       "name": "Steam Deck",
       "source": "steam:top_sellers",
-      "rank": 3,
+      "rank": 2,
       "price": 419.0,
       "steam": 1675200
     },
     {
+      "name": "Dirt Town",
+      "source": "steam:top_sellers",
+      "rank": 4,
+      "price": 19.59,
+      "steam": 5275590
+    },
+    {
       "name": "Rayman Legends Retold",
       "source": "steam:top_sellers",
-      "rank": 6,
+      "rank": 7,
       "price": 39.99,
       "steam": 4084710
     },
     {
-      "name": "Steam Machine",
+      "name": "Cyberpunk 2077 : Édition Ultime",
       "source": "steam:top_sellers",
-      "rank": 8,
-      "price": 1039.0,
-      "steam": 4165910
+      "rank": 9,
+      "price": 33.1,
+      "steam": 32470
     },
     {
       "name": "HUNGER",
@@ -56,74 +64,74 @@
       "steam": 1752080
     },
     {
-      "name": "Tiny Bookshop - Arts and Crafts",
-      "source": "steam:coming_soon",
-      "rank": 21,
-      "price": null,
-      "steam": 5060390
-    },
-    {
-      "name": "Heroes of the Forgotten Land",
-      "source": "steam:coming_soon",
-      "rank": 22,
-      "price": null,
-      "steam": 5581480
-    },
-    {
-      "name": "Nuria's Redemption",
-      "source": "steam:coming_soon",
-      "rank": 23,
-      "price": null,
-      "steam": 3369720
-    },
-    {
-      "name": "Stock Den",
-      "source": "steam:coming_soon",
-      "rank": 24,
-      "price": null,
-      "steam": 5459660
-    },
-    {
-      "name": "ONE MILLION CUBES",
-      "source": "steam:coming_soon",
-      "rank": 25,
-      "price": null,
-      "steam": 5532670
-    },
-    {
-      "name": "3D Printing Store Simulator",
-      "source": "steam:coming_soon",
-      "rank": 26,
-      "price": null,
-      "steam": 5353020
-    },
-    {
       "name": "Beeline",
       "source": "steam:coming_soon",
-      "rank": 27,
+      "rank": 21,
       "price": null,
       "steam": 4502760
     },
     {
-      "name": "Oomi’s Nook",
-      "source": "steam:coming_soon",
-      "rank": 28,
-      "price": null,
-      "steam": 4164330
-    },
-    {
       "name": "THE WOLF OF TENGRI",
       "source": "steam:coming_soon",
-      "rank": 29,
+      "rank": 22,
       "price": null,
       "steam": 4936590
     },
     {
       "name": "Goblin Must Clean",
       "source": "steam:coming_soon",
-      "rank": 30,
+      "rank": 23,
       "price": null,
       "steam": 5524610
+    },
+    {
+      "name": "RIGGED2EXPLODE",
+      "source": "steam:coming_soon",
+      "rank": 24,
+      "price": null,
+      "steam": 5098280
+    },
+    {
+      "name": "The Willing",
+      "source": "steam:coming_soon",
+      "rank": 25,
+      "price": null,
+      "steam": 5642410
+    },
+    {
+      "name": "RookTalk",
+      "source": "steam:coming_soon",
+      "rank": 26,
+      "price": null,
+      "steam": 5677630
+    },
+    {
+      "name": "Corebreaker: The Sphere Demo",
+      "source": "steam:coming_soon",
+      "rank": 27,
+      "price": null,
+      "steam": 5641790
+    },
+    {
+      "name": "Bannière Pourpre: La Guerre de Libération",
+      "source": "steam:coming_soon",
+      "rank": 28,
+      "price": null,
+      "steam": 4168190
+    },
+    {
+      "name": "Saveur fraise Sci-Fi",
+      "source": "steam:coming_soon",
+      "rank": 29,
+      "price": null,
+      "steam": 3837160
+    },
+    {
+      "name": "Revive! Onsen Town!",
+      "source": "steam:coming_soon",
+      "rank": 30,
+      "price": null,
+      "steam": 3573190
     }
   ],
   "chronicOos": []
