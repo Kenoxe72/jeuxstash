@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-06",
-  "sourcesCount": 18,
+  "date": "2026-12-07",
+  "sourcesCount": 20,
   "matchedTrending": [
     {
       "name": "Warhammer 40,000: Dawn of War IV",
-      "rank": 1,
+      "rank": 3,
       "sources": [
         "steam:top_sellers"
       ],
@@ -17,23 +17,22 @@
         "steam:top_sellers"
       ],
       "steam": 1091500
-    },
-    {
-      "name": "Red Dead Redemption 2",
-      "rank": 8,
-      "sources": [
-        "steam:top_sellers"
-      ],
-      "steam": 1174180
     }
   ],
   "missingCandidates": [
     {
-      "name": "Steam Deck",
+      "name": "Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",
+      "source": "steam:top_sellers",
+      "rank": 1,
+      "price": 18.99,
+      "steam": 5026150
+    },
+    {
+      "name": "Warhammer 40,000: Darktide - Sisters Novitiate Class",
       "source": "steam:top_sellers",
       "rank": 2,
-      "price": 419.0,
-      "steam": 1675200
+      "price": 11.99,
+      "steam": 5026140
     },
     {
       "name": "Dirt Town",
@@ -43,95 +42,109 @@
       "steam": 5275590
     },
     {
-      "name": "Rayman Legends Retold",
+      "name": "Steam Controller",
+      "source": "steam:top_sellers",
+      "rank": 5,
+      "price": 99.0,
+      "steam": 4165870
+    },
+    {
+      "name": "Queen's Domain",
       "source": "steam:top_sellers",
       "rank": 7,
+      "price": 15.59,
+      "steam": 1799840
+    },
+    {
+      "name": "Rayman Legends Retold",
+      "source": "steam:top_sellers",
+      "rank": 8,
       "price": 39.99,
       "steam": 4084710
     },
     {
-      "name": "Cyberpunk 2077 : Édition Ultime",
+      "name": "Unharvest",
       "source": "steam:top_sellers",
       "rank": 9,
+      "price": 5.43,
+      "steam": 5138990
+    },
+    {
+      "name": "Cyberpunk 2077 : Édition Ultime",
+      "source": "steam:top_sellers",
+      "rank": 10,
       "price": 33.1,
       "steam": 32470
     },
     {
-      "name": "HUNGER",
-      "source": "steam:top_sellers",
-      "rank": 10,
-      "price": 35.95,
-      "steam": 1752080
-    },
-    {
-      "name": "Beeline",
+      "name": "ALPENGLIDE",
       "source": "steam:coming_soon",
       "rank": 21,
       "price": null,
-      "steam": 4502760
+      "steam": 4021090
     },
     {
-      "name": "THE WOLF OF TENGRI",
+      "name": "Demon Doorman",
       "source": "steam:coming_soon",
       "rank": 22,
       "price": null,
-      "steam": 4936590
+      "steam": 5584520
     },
     {
-      "name": "Goblin Must Clean",
+      "name": "My Tradwife is a Femboy?",
       "source": "steam:coming_soon",
       "rank": 23,
       "price": null,
-      "steam": 5524610
+      "steam": 3943310
     },
     {
-      "name": "RIGGED2EXPLODE",
+      "name": "Milk Homestead",
       "source": "steam:coming_soon",
       "rank": 24,
       "price": null,
-      "steam": 5098280
+      "steam": 5071950
     },
     {
-      "name": "The Willing",
+      "name": "DraFG Demo",
       "source": "steam:coming_soon",
       "rank": 25,
       "price": null,
-      "steam": 5642410
+      "steam": 5557000
     },
     {
-      "name": "RookTalk",
+      "name": "Meme City Mayhem Silver Edition",
       "source": "steam:coming_soon",
       "rank": 26,
       "price": null,
-      "steam": 5677630
+      "steam": 5677470
     },
     {
-      "name": "Corebreaker: The Sphere Demo",
+      "name": "Meme City Mayhem Deluxe Edition",
       "source": "steam:coming_soon",
       "rank": 27,
       "price": null,
-      "steam": 5641790
+      "steam": 5676690
     },
     {
-      "name": "Bannière Pourpre: La Guerre de Libération",
+      "name": "Selling Stars: An Idle Space Game",
       "source": "steam:coming_soon",
       "rank": 28,
       "price": null,
-      "steam": 4168190
+      "steam": 5586660
     },
     {
-      "name": "Saveur fraise Sci-Fi",
+      "name": "The Last Curator",
       "source": "steam:coming_soon",
       "rank": 29,
       "price": null,
-      "steam": 3837160
+      "steam": 5343300
     },
     {
-      "name": "Revive! Onsen Town!",
+      "name": "Once Upon a Swagman",
       "source": "steam:coming_soon",
       "rank": 30,
       "price": null,
-      "steam": 3573190
+      "steam": 4080200
     }
   ],
   "chronicOos": []
