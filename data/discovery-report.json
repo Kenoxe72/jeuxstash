@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-08",
-  "sourcesCount": 19,
+  "date": "2026-12-09",
+  "sourcesCount": 18,
   "matchedTrending": [
     {
-      "name": "Warhammer 40,000: Dawn of War IV",
-      "rank": 4,
-      "sources": [
-        "steam:top_sellers"
-      ],
-      "steam": null
-    },
-    {
       "name": "Cyberpunk 2077",
-      "rank": 5,
+      "rank": 8,
       "sources": [
         "steam:top_sellers"
       ],
       "steam": 1091500
+    },
+    {
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "rank": 10,
+      "sources": [
+        "steam:top_sellers"
+      ],
+      "steam": null
     }
   ],
   "missingCandidates": [
     {
-      "name": "The Planet Crafter - Magnetaris",
+      "name": "Professeur Layton et le Nouveau Monde à vapeur",
       "source": "steam:top_sellers",
       "rank": 1,
-      "price": 9.99,
-      "steam": 5478920
+      "price": 64.99,
+      "steam": 3384600
     },
     {
       "name": "PUKEY GODDESS SHOT TRICK",
@@ -35,305 +35,296 @@
       "steam": 4150720
     },
     {
-      "name": "Planet Crafter: The Galactic Terraformer Edition",
-      "source": "steam:top_sellers",
-      "rank": 3,
-      "price": 29.66,
-      "steam": 45751
-    },
-    {
-      "name": "Dirt Town",
-      "source": "steam:top_sellers",
-      "rank": 6,
-      "price": 19.59,
-      "steam": 5275590
-    },
-    {
       "name": "Steam Machine",
       "source": "steam:top_sellers",
-      "rank": 7,
+      "rank": 3,
       "price": 1039.0,
       "steam": 4165910
     },
     {
-      "name": "Cyberpunk 2077 : Édition Ultime",
+      "name": "Steam Deck",
+      "source": "steam:top_sellers",
+      "rank": 5,
+      "price": 419.0,
+      "steam": 1675200
+    },
+    {
+      "name": "Dirt Town",
+      "source": "steam:top_sellers",
+      "rank": 7,
+      "price": 19.59,
+      "steam": 5275590
+    },
+    {
+      "name": "Warframe: Kullervo Prime Access - Complete",
       "source": "steam:top_sellers",
       "rank": 9,
-      "price": 33.1,
-      "steam": 32470
+      "price": 125.99,
+      "steam": 102259
     },
     {
-      "name": "Warhammer 40,000: Rogue Trader - Processional of the Damned",
-      "source": "steam:top_sellers",
-      "rank": 10,
-      "price": 17.49,
-      "steam": 5247570
-    },
-    {
-      "name": "Circuit Brakers",
+      "name": "Nine Legion",
       "source": "steam:coming_soon",
       "rank": 21,
-      "price": 13.16,
-      "steam": 5058790
+      "price": null,
+      "steam": 5503480
     },
     {
-      "name": "Click or Wait",
+      "name": "Handslayer",
       "source": "steam:coming_soon",
       "rank": 22,
-      "price": 2.39,
-      "steam": 5265640
+      "price": null,
+      "steam": 4933730
     },
     {
-      "name": "Elemental Shifter Demo",
+      "name": "FIND ALL 10: Greece - Coloring Book",
       "source": "steam:coming_soon",
       "rank": 23,
       "price": null,
-      "steam": 5689420
+      "steam": 5148650
     },
     {
-      "name": "Eldkin Demo",
+      "name": "Moove",
       "source": "steam:coming_soon",
       "rank": 24,
       "price": null,
-      "steam": 5598890
+      "steam": 4060580
     },
     {
-      "name": "Motkin",
+      "name": "Streaming Raptae Demo",
       "source": "steam:coming_soon",
       "rank": 25,
       "price": null,
-      "steam": 5585770
+      "steam": 5707890
     },
     {
-      "name": "Viztempo",
+      "name": "Winter Whiskers",
       "source": "steam:coming_soon",
       "rank": 26,
-      "price": 12.31,
-      "steam": 5623560
+      "price": null,
+      "steam": 4484810
     },
     {
-      "name": "Keep the night Demo",
+      "name": "Raftcraft",
       "source": "steam:coming_soon",
       "rank": 27,
       "price": null,
-      "steam": 5355910
+      "steam": 5209580
     },
     {
-      "name": "Elf Delivery",
+      "name": "Hoop Dynasty: Rise of a Legend",
       "source": "steam:coming_soon",
       "rank": 28,
       "price": null,
-      "steam": 5565260
+      "steam": 4968700
     },
     {
-      "name": "A Gift for Everyone",
+      "name": "Hoop Dynasty: Rise of a Legend – Before the Blades",
       "source": "steam:coming_soon",
       "rank": 29,
       "price": null,
-      "steam": 5549530
-    },
-    {
-      "name": "Five Nines - Datacenter Simulator",
-      "source": "steam:coming_soon",
-      "rank": 30,
-      "price": null,
-      "steam": 5003840
+      "steam": 5677720
     }
   ],
   "chronicOos": [
     {
       "name": "Stardew Valley",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/1767-acheter-stardew-valley-pc-mac-jeu-steam/?igr=gamer-47bd4c"
     },
     {
       "name": "Lethal Company",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/15274-acheter-lethal-company-pc-jeu-steam/?igr=gamer-47bd4c"
     },
     {
       "name": "Phasmophobia",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/7677-acheter-phasmophobia-pc-steam/?igr=gamer-47bd4c"
     },
     {
       "name": "Hades",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/5972-acheter-hades-pc-mac-jeu-steam/?igr=gamer-47bd4c"
     },
     {
       "name": "Ghost of Yōtei",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/17722-acheter-ghost-of-yotei-playstation-5-playstation-store/?igr=gamer-47bd4c"
     },
     {
       "name": "The Witcher 4",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/6962-acheter-the-witcher-4-pc/?igr=gamer-47bd4c"
     },
     {
       "name": "Hades II",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/13290-acheter-hades-ii-pc-steam/?igr=gamer-47bd4c"
     },
     {
       "name": "Sekiro: Shadows Die Twice",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/3325-acheter-sekiro-shadows-die-twice-goty-edition-goty-edition-pc-jeu-steam-europe/?igr=gamer-47bd4c"
     },
     {
       "name": "Schedule I",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/18918-acheter-schedule-i-pc-jeu-steam/?igr=gamer-47bd4c"
     },
     {
       "name": "Alan Wake 2",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/7493-acheter-alan-wake-2-pc-jeu/?igr=gamer-47bd4c"
     },
     {
       "name": "Marvel's Spider-Man 2",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/15218-acheter-marvel-s-spider-man-2-playstation-5-jeu-playstation-store-europe/?igr=gamer-47bd4c"
     },
     {
       "name": "God of War Ragnarök",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/9312-acheter-god-of-war-ragnarok-playstation-5-jeu-playstation-store-europe/?igr=gamer-47bd4c"
     },
     {
       "name": "Horizon Forbidden West",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/13049-acheter-horizon-forbidden-west-playstation-5-playstation-4-jeu-playstation-store-europe/?igr=gamer-47bd4c"
     },
     {
       "name": "The Last of Us Part I",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/12105-acheter-the-last-of-us-part-i-playstation-5-jeu-playstation-store-europe/?igr=gamer-47bd4c"
     },
     {
       "name": "Astro Bot",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/16944-acheter-astro-bot-playstation-5-jeu-playstation-store-europe/?igr=gamer-47bd4c"
     },
     {
       "name": "R.E.P.O.",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/18808-acheter-steam-r-e-p-o-pc-jeu-steam/?igr=gamer-47bd4c"
     },
     {
       "name": "Raft",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/2627-acheter-steam-jeu-steam-raft?igr=gamer-47bd4c"
     },
     {
       "name": "Sons of the Forest",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/5953-acheter-steam-sons-of-the-forest-pc-steam?igr=gamer-47bd4c"
     },
     {
       "name": "Portal 2",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/220-acheter-steam-portal-2-pc-mac-jeu-steam?igr=gamer-47bd4c"
     },
     {
       "name": "Left 4 Dead 2",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/733-acheter-steam-left-4-dead-2-pc-mac-jeu-steam?igr=gamer-47bd4c"
     },
     {
       "name": "Animal Well",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/16313-acheter-steam-animal-well-pc-jeu-steam?igr=gamer-47bd4c"
     },
     {
       "name": "Nine Sols",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/13794-acheter-steam-nine-sols-pc-mac-steam?igr=gamer-47bd4c"
     },
     {
-      "name": "Yakuza 0",
+      "name": "Control Ultimate Edition",
       "oosDays": 14,
+      "ig": "https://www.instant-gaming.com/fr/7467-acheter-steam-control-ultimate-edition-ultimate-edition-pc-jeu-steam-europe?igr=gamer-47bd4c"
+    },
+    {
+      "name": "Yakuza 0",
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/3104-acheter-steam-yakuza-0-pc-steam?igr=gamer-47bd4c"
     },
     {
       "name": "STAR WARS Jedi: Survivor",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/14063-acheter-steam-star-wars-jedi-survivor-pc-jeu-steam?igr=gamer-47bd4c"
     },
     {
       "name": "F1 25",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/18916-acheter-ea-app-f1-25-pc-steam?igr=gamer-47bd4c"
     },
     {
       "name": "EA Sports FC 26",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/22947-acheter-ea-app-ea-sports-fc-26-the-world-s-game-edition-pc-ea-app?igr=gamer-47bd4c"
     },
     {
       "name": "Diablo IV",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/5680-acheter-battle-net-diablo-iv-pc-battle-net?igr=gamer-47bd4c"
     },
     {
       "name": "Titanfall 2",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/7149-acheter-steam-titanfall-2-ultimate-edition-ultimate-edition-pc-jeu-steam?igr=gamer-47bd4c"
     },
     {
       "name": "Grounded",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/6268-acheter-steam-grounded-pc-jeu-steam?igr=gamer-47bd4c"
     },
     {
       "name": "NINJA GAIDEN 4",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/18599-acheter-steam-ninja-gaiden-4-pc-steam?igr=gamer-47bd4c"
     },
     {
       "name": "Mass Effect Legendary Edition",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/15228-acheter-steam-mass-effect-legendary-edition-legendary-edition-pc-jeu-steam?igr=gamer-47bd4c"
     },
     {
       "name": "Dragon Age: The Veilguard",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/6367-acheter-steam-dragon-age-the-veilguard-pc-jeu-steam?igr=gamer-47bd4c"
     },
     {
       "name": "Dead Space",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/16850-acheter-steam-dead-space-2023-pc-steam?igr=gamer-47bd4c"
     },
     {
       "name": "Alan Wake Remastered",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/9490-acheter-epic-games-alan-wake-remastered-remastered-pc-jeu-epic-games?igr=gamer-47bd4c"
     },
     {
       "name": "Half-Life: Alyx",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/5816-acheter-steam-half-life-alyx-vr-pc-steam?igr=gamer-47bd4c"
     },
     {
       "name": "Tom Clancy's Rainbow Six Siege",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/1857-acheter-ubisoft-connect-tom-clancy-s-rainbow-six-siege-ultimate-edition-pc-ubisoft-connect?igr=gamer-47bd4c"
     },
     {
       "name": "Garry's Mod",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/6401-acheter-steam-garry-s-mod-pc-mac-jeu-steam?igr=gamer-47bd4c"
     },
     {
       "name": "Need for Speed Unbound",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/13496-acheter-steam-need-for-speed-unbound-pc-jeu-steam?igr=gamer-47bd4c"
     },
     {
       "name": "NBA 2K26",
-      "oosDays": 14,
+      "oosDays": 15,
       "ig": "https://www.instant-gaming.com/fr/21128-acheter-steam-nba-2k26-slam-edition-pc-steam?igr=gamer-47bd4c"
     }
   ]
