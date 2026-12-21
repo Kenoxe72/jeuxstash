@@ -62,7 +62,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/1767/616x353/stardew-valley-pc-mac-jeu-steam-cover.jpg",
     "low": 13.69,
     "store": 13.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 8.39
   },
   {
@@ -167,7 +167,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "cover": "https://gaming-cdn.com/images/products/15274/616x353/lethal-company-pc-jeu-steam-cover.jpg",
     "store": 9.75,
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "Phasmophobia",
@@ -186,7 +186,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "cover": "https://gaming-cdn.com/images/products/7677/616x353/phasmophobia-pc-steam-cover.jpg",
     "store": 18.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 13.29
   },
   {
@@ -223,7 +223,7 @@ window.JEUXSTASH_CATALOG = [
     "ig": "https://www.instant-gaming.com/fr/7119-acheter-valheim-pc-mac-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Valheim",
     "price": 21.15,
-    "stock": "out",
+    "stock": "ok",
     "platforms": [
       "pc"
     ],
@@ -250,7 +250,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/5972/616x353/hades-pc-mac-jeu-steam-cover.jpg",
     "low": 19.3,
     "store": 24.5,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 6.12
   },
   {
@@ -264,7 +264,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 632360,
     "ig": "https://www.instant-gaming.com/fr/4378-acheter-risk-of-rain-2-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Risk+of+Rain+2",
-    "price": 7.36,
+    "price": 7.26,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -314,7 +314,7 @@ window.JEUXSTASH_CATALOG = [
     "ig": "https://www.instant-gaming.com/fr/16809-acheter-call-of-duty-modern-warfare-4-pc-xbox-series-x-s-microsoft-store/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Call+of+Duty+Modern+Warfare+4",
     "price": 57.71,
-    "stock": "out",
+    "stock": "ok",
     "platforms": [
       "pc",
       "xbox"
@@ -329,9 +329,8 @@ window.JEUXSTASH_CATALOG = [
       "call of duty mw4"
     ],
     "low": 51.59,
-    "popularity": 97,
-    "trendingRank": 3,
-    "oosDays": 4
+    "popularity": 96,
+    "trendingRank": 4
   },
   {
     "name": "Resident Evil Requiem",
@@ -451,7 +450,7 @@ window.JEUXSTASH_CATALOG = [
       "yotei",
       "ghost yotei"
     ],
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "The Witcher 4",
@@ -478,7 +477,7 @@ window.JEUXSTASH_CATALOG = [
       "thewitcher4"
     ],
     "popularity": 75,
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "Xbox Game Pass Ultimate — 1 mois",
@@ -666,7 +665,7 @@ window.JEUXSTASH_CATALOG = [
       "game pass pc 3 mois"
     ],
     "low": 33.99,
-    "oosDays": 18
+    "oosDays": 19
   },
   {
     "name": "Minecraft",
@@ -699,7 +698,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/21656/616x353/ea-sports-fc-27-pc-ea-app-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/21656-acheter-ea-sports-fc-27-pc-ea-app/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=EA+Sports+FC+27",
-    "price": 44.88,
+    "price": 42.21,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -712,9 +711,11 @@ window.JEUXSTASH_CATALOG = [
       "fifa 27",
       "fc 2027"
     ],
-    "low": 44.88,
-    "popularity": 88,
-    "isLow": true
+    "low": 42.21,
+    "popularity": 91,
+    "isLow": true,
+    "dropPct": 6,
+    "trendingRank": 9
   },
   {
     "name": "Black Myth: Wukong",
@@ -881,8 +882,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "amazon": "Kingdom Come Deliverance 2",
     "low": 17.84,
-    "isLow": true,
-    "dropPct": 7
+    "isLow": true
   },
   {
     "name": "Silent Hill 2",
@@ -978,7 +978,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "amazon": "Hades II",
     "low": 16.2,
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "Split Fiction",
@@ -1210,7 +1210,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "amazon": "Sekiro PC",
     "low": 33.33,
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "Dragon's Dogma 2",
@@ -1280,7 +1280,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "amazon": "Schedule I",
     "low": 17.84,
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
@@ -1327,7 +1327,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "amazon": "Alan Wake 2",
     "low": 39.99,
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "Baldur's Gate 3",
@@ -1350,9 +1350,9 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/4804/616x353/baldur-s-gate-3-pc-jeu-gog-com-cover.jpg",
     "low": 49.99,
     "store": 59.99,
-    "popularity": 99,
+    "popularity": 97,
     "steamPrice": 38.99,
-    "trendingRank": 1
+    "trendingRank": 3
   },
   {
     "name": "Elden Ring",
@@ -1375,9 +1375,8 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/4824/616x353/elden-ring-pc-steam-cover.jpg",
     "low": 22.1,
     "store": 59.99,
-    "popularity": 91,
-    "steamPrice": 38.99,
-    "trendingRank": 9
+    "popularity": 85,
+    "steamPrice": 38.99
   },
   {
     "name": "Cyberpunk 2077",
@@ -1400,9 +1399,9 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/840/616x353/cyberpunk-2077-pc-jeu-gog-com-cover.jpg",
     "low": 31.69,
     "store": 59.99,
-    "popularity": 96,
+    "popularity": 90,
     "steamPrice": 17.99,
-    "trendingRank": 4
+    "trendingRank": 10
   },
   {
     "name": "GTA V Enhanced",
@@ -1835,7 +1834,7 @@ window.JEUXSTASH_CATALOG = [
     "stock": "out",
     "amazon": "Spider-Man 2 PS5",
     "low": 65.9,
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "God of War Ragnarök",
@@ -1856,7 +1855,7 @@ window.JEUXSTASH_CATALOG = [
     "stock": "out",
     "amazon": "God of War Ragnarok PS5",
     "low": 43.42,
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "Horizon Forbidden West",
@@ -1877,7 +1876,7 @@ window.JEUXSTASH_CATALOG = [
     "stock": "out",
     "amazon": "Horizon Forbidden West PS5",
     "low": 36.41,
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "The Last of Us Part I",
@@ -1898,7 +1897,7 @@ window.JEUXSTASH_CATALOG = [
     "stock": "out",
     "amazon": "The Last of Us Part I PS5",
     "low": 67.02,
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "Astro Bot",
@@ -1919,7 +1918,7 @@ window.JEUXSTASH_CATALOG = [
     "stock": "out",
     "amazon": "Astro Bot PS5",
     "low": 63.99,
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "Call of Duty: Black Ops 7",
@@ -1946,7 +1945,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 41.99,
     "popularity": 90,
-    "oosDays": 7
+    "oosDays": 8
   },
   {
     "name": "Halo Infinite Campaign",
@@ -2242,7 +2241,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "store": 9.49,
     "cover": "https://gaming-cdn.com/images/products/18808/616x353/r-e-p-o-pc-jeu-steam-cover.jpg",
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 6.16
   },
   {
@@ -2277,7 +2276,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 1282100,
     "ig": "https://www.instant-gaming.com/fr/13288-acheter-steam-remnant-2-pc-jeu-steam-europe-us-canada/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Remnant%20II",
-    "price": 4.48,
+    "price": 4.37,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2387,7 +2386,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/13289-acheter-steam-armored-core-vi-fires-of-rubicon-pc-jeu-steam-europe?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=ARMORED%20CORE%20VI%20FIRES%20OF%20RUBICON",
-    "price": 25.64,
+    "price": 25.96,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2426,7 +2425,7 @@ window.JEUXSTASH_CATALOG = [
     "low": 4.89,
     "store": 29.99,
     "steamPrice": 7.49,
-    "oosDays": 3
+    "oosDays": 4
   },
   {
     "name": "DOOM Eternal",
@@ -2567,8 +2566,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 4.85,
     "store": 59.99,
-    "steamPrice": 5.99,
-    "dropPct": 11
+    "steamPrice": 5.99
   },
   {
     "name": "Persona 5 Royal",
@@ -2679,7 +2677,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/2364-acheter-steam-dark-souls-remastered-pc-jeu-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=DARK%20SOULS%20REMASTERED",
-    "price": 18.27,
+    "price": 18.16,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2800,7 +2798,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/7367-acheter-steam-avowed-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Avowed",
-    "price": 16.56,
+    "price": 18.48,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2883,7 +2881,7 @@ window.JEUXSTASH_CATALOG = [
       "raft"
     ],
     "store": 20.49,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 13.72
   },
   {
@@ -2957,7 +2955,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 19.99,
     "store": 28.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 7.82
   },
   {
@@ -2983,7 +2981,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 6.94,
     "store": 9.69,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 1.93
   },
   {
@@ -3009,7 +3007,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 3.61,
     "store": 9.69,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 1.93
   },
   {
@@ -3106,7 +3104,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 18,
     "store": 24.5,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 17.15
   },
   {
@@ -3131,7 +3129,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 18.79,
     "store": 28.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 14.49
   },
   {
@@ -3221,7 +3219,7 @@ window.JEUXSTASH_CATALOG = [
     "ig": "https://www.instant-gaming.com/fr/7467-acheter-steam-control-ultimate-edition-ultimate-edition-pc-jeu-steam-europe?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Control%20Ultimate%20Edition",
     "price": 5.01,
-    "stock": "ok",
+    "stock": "out",
     "platforms": [
       "pc"
     ],
@@ -3232,8 +3230,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 5.01,
     "store": 39.99,
-    "steamPrice": 3.99,
-    "isLow": true
+    "steamPrice": 3.99
   },
   {
     "name": "Yakuza 0",
@@ -3257,7 +3254,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 9,
     "store": 49.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 19.99
   },
   {
@@ -3331,7 +3328,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 9.73,
     "store": 39.99,
-    "oosDays": 7,
+    "oosDays": 8,
     "steamPrice": 7.19
   },
   {
@@ -3356,7 +3353,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 34.19,
     "store": 69.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 10.49
   },
   {
@@ -3479,7 +3476,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 43.49,
     "store": 49.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 29.99
   },
   {
@@ -3504,7 +3501,8 @@ window.JEUXSTASH_CATALOG = [
       "ea fc 26"
     ],
     "low": 35.99,
-    "store": 69.99
+    "store": 69.99,
+    "oosDays": 3
   },
   {
     "name": "PAYDAY 3",
@@ -3516,8 +3514,8 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/6442-acheter-steam-payday-3-pc-jeu-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=PAYDAY%203",
-    "price": 16.34,
-    "stock": "out",
+    "price": 14.74,
+    "stock": "ok",
     "platforms": [
       "pc"
     ],
@@ -3526,10 +3524,11 @@ window.JEUXSTASH_CATALOG = [
     "aliases": [
       "payday 3"
     ],
-    "low": 15.49,
+    "low": 14.74,
     "store": 28.49,
-    "oosDays": 6,
-    "steamPrice": 14.24
+    "steamPrice": 14.24,
+    "dropPct": 10,
+    "isLow": true
   },
   {
     "name": "Hunt: Showdown 1896",
@@ -3605,7 +3604,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 43.99,
     "store": 49.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 29.99
   },
   {
@@ -3669,7 +3668,7 @@ window.JEUXSTASH_CATALOG = [
     "ig": "https://www.instant-gaming.com/fr/8907-acheter-steam-uncharted-legacy-of-thieves-collection-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Uncharted%3A%20Legacy%20of%20Thieves%20Collection",
     "price": 14.12,
-    "stock": "out",
+    "stock": "ok",
     "platforms": [
       "pc"
     ],
@@ -3704,7 +3703,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 22.61,
     "store": 29.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 4.49
   },
   {
@@ -3752,7 +3751,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 19.99,
     "store": 39.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 15.99
   },
   {
@@ -3801,7 +3800,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 7.39,
     "store": 29.99,
-    "oosDays": 18,
+    "oosDays": 19,
     "steamPrice": 7.49
   },
   {
@@ -3814,7 +3813,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/17854-acheter-steam-cronos-the-new-dawn-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Cronos%3A%20The%20New%20Dawn",
-    "price": 18.48,
+    "price": 18.91,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -3826,8 +3825,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 17.29,
     "store": 59.99,
-    "steamPrice": 29.99,
-    "dropPct": 7
+    "steamPrice": 29.99
   },
   {
     "name": "NINJA GAIDEN 4",
@@ -3852,7 +3850,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 33,
     "store": 69.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 34.99
   },
   {
@@ -3878,7 +3876,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 23,
     "store": 59.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 5.99
   },
   {
@@ -3903,7 +3901,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 28.34,
     "store": 59.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 14.99
   },
   {
@@ -3977,7 +3975,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 20.45,
     "store": 59.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 5.99
   },
   {
@@ -4000,7 +3998,7 @@ window.JEUXSTASH_CATALOG = [
       "alan wake remastered"
     ],
     "low": 9.99,
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "Half-Life: Alyx",
@@ -4024,7 +4022,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 42.31,
     "store": 57.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 14.49
   },
   {
@@ -4137,7 +4135,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/6460-acheter-steam-metro-exodus-steam-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Metro%20Exodus",
-    "price": 3.84,
+    "price": 3.73,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -4249,7 +4247,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "steam": 359550,
     "low": 33.05,
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "SnowRunner",
@@ -4310,7 +4308,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/14345-acheter-steam-microsoft-flight-simulator-2024-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Microsoft%20Flight%20Simulator%202024",
-    "price": 70.64,
+    "price": 70.1,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -4406,7 +4404,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/8863-acheter-steam-cities-skylines-ii-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Cities%3A%20Skylines%20II",
-    "price": 31.63,
+    "price": 30.34,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -4515,7 +4513,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 1846380,
     "low": 24.38,
     "store": 69.99,
-    "oosDays": 26,
+    "oosDays": 27,
     "steamPrice": 6.99
   },
   {
@@ -4541,7 +4539,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 3472040,
     "low": 13.29,
     "store": 69.99,
-    "oosDays": 26
+    "oosDays": 27
   },
   {
     "name": "FINAL FANTASY VII REBIRTH",
@@ -4743,7 +4741,7 @@ window.JEUXSTASH_CATALOG = [
       "rottr"
     ],
     "low": 3.69,
-    "oosDays": 6,
+    "oosDays": 7,
     "steamPrice": 2.99
   },
   {
@@ -5144,7 +5142,7 @@ window.JEUXSTASH_CATALOG = [
     "low": 48.99
   }
 ];
-window.JEUXSTASH_PRICES_UPDATED = "2026-12-20";
+window.JEUXSTASH_PRICES_UPDATED = "2026-12-21";
 
 /** Jeux à venir / précommandes (cat « coming » + vérification date de sortie non dépassée) */
 window.JEUXSTASH_COMING = {
