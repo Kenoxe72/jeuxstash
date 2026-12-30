@@ -13,15 +13,14 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/21740/616x353/wardogs-pc-steam-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/21740-acheter-wardogs-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=WARDOGS",
-    "price": 26.66,
+    "price": 26.67,
     "stock": "ok",
     "platforms": [
       "pc"
     ],
     "low": 26.66,
     "store": 39.99,
-    "steamPrice": 31.99,
-    "isLow": true
+    "steamPrice": 31.99
   },
   {
     "name": "It Takes Two",
@@ -63,7 +62,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/1767/616x353/stardew-valley-pc-mac-jeu-steam-cover.jpg",
     "low": 13.69,
     "store": 13.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 8.39
   },
   {
@@ -120,7 +119,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 728880,
     "ig": "https://www.instant-gaming.com/fr/2705-acheter-overcooked-2-pc-mac-jeu-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Overcooked+2",
-    "price": 5.64,
+    "price": 5.65,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -169,7 +168,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "cover": "https://gaming-cdn.com/images/products/15274/616x353/lethal-company-pc-jeu-steam-cover.jpg",
     "store": 9.75,
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "Phasmophobia",
@@ -188,7 +187,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "cover": "https://gaming-cdn.com/images/products/7677/616x353/phasmophobia-pc-steam-cover.jpg",
     "store": 18.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 13.29
   },
   {
@@ -202,7 +201,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 553850,
     "ig": "https://www.instant-gaming.com/fr/9575-acheter-helldivers-2-pc-jeu-steam-europe-us-canada/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Helldivers+2",
-    "price": 23.46,
+    "price": 23.47,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -210,8 +209,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/9575/616x353/helldivers-2-pc-jeu-steam-europe-us-canada-cover.jpg",
     "low": 23.46,
     "store": 39.99,
-    "steamPrice": 29.99,
-    "isLow": true
+    "steamPrice": 29.99
   },
   {
     "name": "Valheim",
@@ -224,7 +222,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 892970,
     "ig": "https://www.instant-gaming.com/fr/7119-acheter-valheim-pc-mac-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Valheim",
-    "price": 20.8,
+    "price": 21.33,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -244,7 +242,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 1145360,
     "ig": "https://www.instant-gaming.com/fr/5972-acheter-hades-pc-mac-jeu-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Hades",
-    "price": 20.59,
+    "price": 20.6,
     "stock": "out",
     "platforms": [
       "pc"
@@ -252,7 +250,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/5972/616x353/hades-pc-mac-jeu-steam-cover.jpg",
     "low": 19.3,
     "store": 24.5,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 6.12
   },
   {
@@ -266,7 +264,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 632360,
     "ig": "https://www.instant-gaming.com/fr/4378-acheter-risk-of-rain-2-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Risk+of+Rain+2",
-    "price": 7.24,
+    "price": 7.25,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -315,8 +313,8 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/16809/616x353/call-of-duty-modern-warfare-4-xbox-series-x-s-pc-microsoft-store-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/16809-acheter-call-of-duty-modern-warfare-4-pc-xbox-series-x-s-microsoft-store/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Call+of+Duty+Modern+Warfare+4",
-    "price": 57.61,
-    "stock": "out",
+    "price": 57.62,
+    "stock": "ok",
     "platforms": [
       "pc",
       "xbox"
@@ -331,7 +329,8 @@ window.JEUXSTASH_CATALOG = [
       "call of duty mw4"
     ],
     "low": 51.59,
-    "popularity": 92
+    "popularity": 94,
+    "trendingRank": 6
   },
   {
     "name": "Resident Evil Requiem",
@@ -344,7 +343,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/9000/616x353/resident-evil-requiem-pc-steam-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/9000-acheter-resident-evil-requiem-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Resident+Evil+Requiem",
-    "price": 33.34,
+    "price": 33.35,
     "stock": "out",
     "platforms": [
       "pc"
@@ -371,7 +370,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/8400/616x353/crimson-desert-enhanced-pc-mac-steam-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/8400-acheter-crimson-desert-enhanced-pc-mac-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Crimson+Desert",
-    "price": 53.87,
+    "price": 53.88,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -395,14 +394,15 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/21402/616x353/pragmata-deluxe-edition-pc-steam-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/21402-acheter-pragmata-deluxe-edition-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Pragmata",
-    "price": 44.7,
+    "price": 44.71,
     "stock": "out",
     "platforms": [
       "pc"
     ],
     "store": 69.99,
     "amazon": "Pragmata",
-    "low": 43.57
+    "low": 43.57,
+    "oosDays": 3
   },
   {
     "name": "Mafia: The Old Country",
@@ -415,7 +415,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/19337/616x353/mafia-the-old-country-pc-steam-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/19337-acheter-mafia-the-old-country-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Mafia+The+Old+Country",
-    "price": 29.65,
+    "price": 29.66,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -451,7 +451,7 @@ window.JEUXSTASH_CATALOG = [
       "yotei",
       "ghost yotei"
     ],
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "The Witcher 4",
@@ -478,7 +478,7 @@ window.JEUXSTASH_CATALOG = [
       "thewitcher4"
     ],
     "popularity": 75,
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "Xbox Game Pass Ultimate — 1 mois",
@@ -516,7 +516,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/4994/616x353/xbox-game-pass-ultimate-3-mois-xbox-one-xbox-series-x-s-pc-microsoft-store-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/4994-acheter-xbox-game-pass-ultimate-3-mois-xbox-one-xbox-series-x-s-pc-microsoft-store/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Xbox+Game+Pass+Ultimate+3",
-    "price": 48,
+    "price": 48.01,
     "stock": "ok",
     "platforms": [
       "pc",
@@ -632,7 +632,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/1/616x353/xbox-game-pass-essential-12-mois-xbox-one-xbox-series-x-s-pc-microsoft-store-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/1-acheter-xbox-game-pass-essential-12-mois-xbox-one-xbox-series-x-s-pc-microsoft-store/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Xbox+Game+Pass+Essential+12",
-    "price": 56.54,
+    "price": 56.55,
     "stock": "ok",
     "platforms": [
       "pc",
@@ -655,7 +655,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/7613/616x353/xbox-game-pass-3-mois-pc-microsoft-store-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/7613-acheter-xbox-game-pass-3-mois-pc-microsoft-store/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=PC+Game+Pass",
-    "price": 36.27,
+    "price": 36.28,
     "stock": "out",
     "platforms": [
       "pc"
@@ -666,7 +666,7 @@ window.JEUXSTASH_CATALOG = [
       "game pass pc 3 mois"
     ],
     "low": 33.99,
-    "oosDays": 27
+    "oosDays": 28
   },
   {
     "name": "Minecraft",
@@ -680,14 +680,13 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/12567/616x353/minecraft-java-bedrock-edition-pc-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/12567-acheter-minecraft-java-bedrock-edition-pc/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Minecraft",
-    "price": 15.99,
+    "price": 16,
     "stock": "ok",
     "platforms": [
       "pc"
     ],
     "amazon": "Minecraft Java Bedrock",
-    "low": 15.99,
-    "isLow": true
+    "low": 15.99
   },
   {
     "name": "EA Sports FC 27",
@@ -700,7 +699,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/21656/616x353/ea-sports-fc-27-pc-ea-app-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/21656-acheter-ea-sports-fc-27-pc-ea-app/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=EA+Sports+FC+27",
-    "price": 40.54,
+    "price": 40.33,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -713,7 +712,7 @@ window.JEUXSTASH_CATALOG = [
       "fifa 27",
       "fc 2027"
     ],
-    "low": 40.54,
+    "low": 40.33,
     "popularity": 88,
     "isLow": true
   },
@@ -732,7 +731,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/7678/616x353/black-myth-wukong-pc-steam-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/7678-acheter-black-myth-wukong-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Black+Myth+Wukong",
-    "price": 38.29,
+    "price": 38.3,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -780,7 +779,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/7930/616x353/monster-hunter-wilds-pc-steam-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/7930-acheter-monster-hunter-wilds-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Monster+Hunter+Wilds",
-    "price": 24.1,
+    "price": 24.11,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -829,7 +828,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/8043/616x353/indiana-jones-et-le-cercle-ancien-pc-jeu-steam-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/8043-acheter-indiana-jones-et-le-cercle-ancien-pc-jeu-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Indiana+Jones+Great+Circle",
-    "price": 37.12,
+    "price": 37.13,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -852,7 +851,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/16798/616x353/doom-the-dark-ages-pc-jeu-steam-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/16798-acheter-doom-the-dark-ages-pc-jeu-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=DOOM+The+Dark+Ages",
-    "price": 24.42,
+    "price": 24.43,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -898,14 +897,13 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/13083/616x353/silent-hill-2-pc-jeu-steam-europe-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/13083-acheter-silent-hill-2-pc-jeu-steam-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Silent+Hill+2",
-    "price": 18.66,
+    "price": 18.67,
     "stock": "ok",
     "platforms": [
       "pc"
     ],
     "amazon": "Silent Hill 2 PC",
-    "low": 18.66,
-    "isLow": true
+    "low": 18.66
   },
   {
     "name": "Ghost of Tsushima Director's Cut",
@@ -923,7 +921,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/9093/616x353/ghost-of-tsushima-director-s-cut-pc-steam-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/9093-acheter-ghost-of-tsushima-director-s-cut-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Ghost+of+Tsushima",
-    "price": 24.21,
+    "price": 24.22,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -977,7 +975,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "amazon": "Hades II",
     "low": 16.2,
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "Split Fiction",
@@ -993,7 +991,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/17864/616x353/split-fiction-pc-jeu-ea-app-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/17864-acheter-split-fiction-pc-jeu-ea-app/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Split+Fiction",
-    "price": 46.4,
+    "price": 46.41,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -1017,7 +1015,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/10140/616x353/warhammer-40-000-space-marine-2-pc-steam-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/10140-acheter-warhammer-40-000-space-marine-2-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Space+Marine+2",
-    "price": 15.99,
+    "price": 16,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -1039,7 +1037,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/16874/616x353/stellar-blade-pc-steam-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/16874-acheter-stellar-blade-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Stellar+Blade",
-    "price": 37.65,
+    "price": 37.66,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -1134,7 +1132,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/6008/616x353/street-fighter-6-pc-jeu-steam-europe-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/6008-acheter-street-fighter-6-pc-jeu-steam-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Street+Fighter+6",
-    "price": 13.11,
+    "price": 13.12,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -1203,14 +1201,14 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/3325/616x353/sekiro-shadows-die-twice-goty-edition-goty-edition-pc-jeu-steam-europe-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/3325-acheter-sekiro-shadows-die-twice-goty-edition-goty-edition-pc-jeu-steam-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Sekiro",
-    "price": 35.56,
+    "price": 35.57,
     "stock": "out",
     "platforms": [
       "pc"
     ],
     "amazon": "Sekiro PC",
     "low": 33.33,
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "Dragon's Dogma 2",
@@ -1234,7 +1232,8 @@ window.JEUXSTASH_CATALOG = [
       "pc"
     ],
     "amazon": "Dragon's Dogma 2",
-    "low": 12.21
+    "low": 12.21,
+    "oosDays": 3
   },
   {
     "name": "Until Dawn",
@@ -1250,7 +1249,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/15739/616x353/until-dawn-pc-steam-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/15739-acheter-until-dawn-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Until+Dawn",
-    "price": 29.33,
+    "price": 29.34,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -1280,7 +1279,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "amazon": "Schedule I",
     "low": 17.84,
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
@@ -1297,7 +1296,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/9766/616x353/s-t-a-l-k-e-r-2-heart-of-chornobyl-xbox-series-x-s-microsoft-store-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/9766-acheter-s-t-a-l-k-e-r-2-heart-of-chornobyl-xbox-series-x-s-microsoft-store/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=STALKER+2",
-    "price": 38.29,
+    "price": 38.3,
     "stock": "ok",
     "platforms": [
       "xbox",
@@ -1320,14 +1319,14 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/7493/616x353/alan-wake-2-pc-jeu-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/7493-acheter-alan-wake-2-pc-jeu/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Alan+Wake+2",
-    "price": 42.67,
+    "price": 42.68,
     "stock": "out",
     "platforms": [
       "pc"
     ],
     "amazon": "Alan Wake 2",
     "low": 39.99,
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "Baldur's Gate 3",
@@ -1341,7 +1340,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 1086940,
     "ig": "https://www.instant-gaming.com/fr/4804-acheter-baldur-s-gate-3-pc-jeu-gog-com/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Baldur%27s+Gate+3",
-    "price": 53.34,
+    "price": 53.35,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -1350,9 +1349,9 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/4804/616x353/baldur-s-gate-3-pc-jeu-gog-com-cover.jpg",
     "low": 49.99,
     "store": 59.99,
-    "popularity": 94,
+    "popularity": 93,
     "steamPrice": 38.99,
-    "trendingRank": 6
+    "trendingRank": 7
   },
   {
     "name": "Elden Ring",
@@ -1366,7 +1365,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 1245620,
     "ig": "https://www.instant-gaming.com/fr/4824-acheter-elden-ring-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Elden+Ring",
-    "price": 35.2,
+    "price": 35.21,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -1390,7 +1389,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 1091500,
     "ig": "https://www.instant-gaming.com/fr/840-acheter-cyberpunk-2077-pc-jeu-gog-com/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Cyberpunk+2077",
-    "price": 33.49,
+    "price": 33.5,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -1530,7 +1529,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/2540/616x353/watch-dogs-legion-pc-jeu-ubisoft-connect-europe-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/2540-acheter-watch-dogs-legion-pc-jeu-ubisoft-connect-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Watch+Dogs+Legion",
-    "price": 5.64,
+    "price": 5.65,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -1639,7 +1638,7 @@ window.JEUXSTASH_CATALOG = [
     "ig": "https://www.instant-gaming.com/fr/7072-acheter-hogwarts-legacy-l-heritage-de-poudlard-pc-jeu-steam-europe-us-canada/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Hogwarts+Legacy",
     "price": 5.43,
-    "stock": "ok",
+    "stock": "out",
     "platforms": [
       "pc"
     ],
@@ -1647,8 +1646,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/7072/616x353/hogwarts-legacy-l-heritage-de-poudlard-pc-jeu-steam-europe-us-canada-cover.jpg",
     "low": 5.43,
     "store": 59.99,
-    "steamPrice": 5.99,
-    "isLow": true
+    "steamPrice": 5.99
   },
   {
     "name": "God of War",
@@ -1684,7 +1682,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 1817070,
     "ig": "https://www.instant-gaming.com/fr/11907-acheter-marvel-s-spider-man-remastered-pc-jeu-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Marvel%27s+Spider-Man+Remastered",
-    "price": 18.02,
+    "price": 18.03,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -1693,8 +1691,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/11907/616x353/marvel-s-spider-man-remastered-pc-jeu-steam-cover.jpg",
     "low": 18.02,
     "store": 59.99,
-    "steamPrice": 23.99,
-    "isLow": true
+    "steamPrice": 23.99
   },
   {
     "name": "Zelda: Tears of the Kingdom",
@@ -1711,7 +1708,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/4860/616x353/the-legend-of-zelda-tears-of-the-kingdom-switch-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/4860-acheter-the-legend-of-zelda-tears-of-the-kingdom-switch-jeu-nintendo-eshop-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/game/the-legend-of-zelda-tears-of-the-kingdom/",
-    "price": 67.74,
+    "price": 67.76,
     "stock": "ok",
     "amazon": "Zelda Tears of the Kingdom Switch",
     "low": 63.49
@@ -1731,10 +1728,11 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/2616/616x353/the-legend-of-zelda-breath-of-the-wild-switch-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/2616-acheter-the-legend-of-zelda-breath-of-the-wild-switch-jeu-nintendo-eshop-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/game/the-legend-of-zelda-breath-of-the-wild/",
-    "price": 71.05,
+    "price": 71.07,
     "stock": "out",
     "amazon": "Zelda Breath of the Wild Switch",
-    "low": 66.59
+    "low": 66.59,
+    "oosDays": 3
   },
   {
     "name": "Mario Kart 8 Deluxe",
@@ -1751,8 +1749,8 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/2615/616x353/mario-kart-8-deluxe-switch-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/2615-acheter-mario-kart-8-deluxe-switch-jeu-nintendo-eshop-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/game/mario-kart-8-deluxe/",
-    "price": 61.34,
-    "stock": "ok",
+    "price": 61.36,
+    "stock": "out",
     "amazon": "Mario Kart 8 Deluxe Switch",
     "low": 57.49
   },
@@ -1771,7 +1769,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/2618/616x353/super-mario-odyssey-switch-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/2618-acheter-super-mario-odyssey-switch-nintendo-eshop/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/game/super-mario-odyssey/",
-    "price": 58.47,
+    "price": 58.48,
     "stock": "ok",
     "amazon": "Super Mario Odyssey Switch",
     "low": 54.8
@@ -1790,7 +1788,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/4809/616x353/animal-crossing-new-horizons-switch-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/4809-acheter-animal-crossing-new-horizons-switch-jeu-nintendo-eshop-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/game/animal-crossing-new-horizons/",
-    "price": 58.89,
+    "price": 58.9,
     "stock": "ok",
     "amazon": "Animal Crossing New Horizons Switch",
     "low": 55.19
@@ -1810,7 +1808,7 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/3000/616x353/super-smash-bros-ultimate-switch-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/3000-acheter-super-smash-bros-ultimate-switch-jeu-nintendo-eshop-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/game/super-smash-bros-ultimate/",
-    "price": 70.41,
+    "price": 70.43,
     "stock": "ok",
     "amazon": "Super Smash Bros Ultimate Switch",
     "low": 65.99
@@ -1829,11 +1827,11 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/15218/616x353/marvel-s-spider-man-2-playstation-5-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/15218-acheter-marvel-s-spider-man-2-playstation-5-jeu-playstation-store-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/game/marvels-spider-man-2/",
-    "price": 70.32,
+    "price": 70.33,
     "stock": "out",
     "amazon": "Spider-Man 2 PS5",
     "low": 65.9,
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "God of War Ragnarök",
@@ -1850,11 +1848,11 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/9312/616x353/god-of-war-ragnarok-playstation-5-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/9312-acheter-god-of-war-ragnarok-playstation-5-jeu-playstation-store-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/game/god-of-war-ragnarok/",
-    "price": 46.33,
+    "price": 46.34,
     "stock": "out",
     "amazon": "God of War Ragnarok PS5",
     "low": 43.42,
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "Horizon Forbidden West",
@@ -1871,11 +1869,11 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/13049/616x353/horizon-forbidden-west-playstation-5-playstation-4-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/13049-acheter-horizon-forbidden-west-playstation-5-playstation-4-jeu-playstation-store-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/game/horizon-forbidden-west/",
-    "price": 38.85,
+    "price": 38.86,
     "stock": "out",
     "amazon": "Horizon Forbidden West PS5",
     "low": 36.41,
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "The Last of Us Part I",
@@ -1892,11 +1890,11 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/12105/616x353/the-last-of-us-part-i-playstation-5-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/12105-acheter-the-last-of-us-part-i-playstation-5-jeu-playstation-store-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/game/the-last-of-us-part-i/",
-    "price": 71.51,
+    "price": 71.53,
     "stock": "out",
     "amazon": "The Last of Us Part I PS5",
     "low": 67.02,
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "Astro Bot",
@@ -1913,11 +1911,11 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/16944/616x353/astro-bot-playstation-5-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/16944-acheter-astro-bot-playstation-5-jeu-playstation-store-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/game/astro-bot/",
-    "price": 68.28,
+    "price": 68.29,
     "stock": "out",
     "amazon": "Astro Bot PS5",
     "low": 63.99,
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "Call of Duty: Black Ops 7",
@@ -1934,8 +1932,8 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/20546/616x353/call-of-duty-black-ops-7-cross-gen-bundle-xbox-one-xbox-series-x-s-pc-microsoft-store-cover.jpg",
     "ig": "https://www.instant-gaming.com/fr/20546-acheter-call-of-duty-black-ops-7-cross-gen-bundle-xbox-one-xbox-series-x-s-pc-microsoft-store/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Call+of+Duty+Black+Ops+7",
-    "price": 44.8,
-    "stock": "out",
+    "price": 43.64,
+    "stock": "ok",
     "amazon": "Call of Duty Black Ops 7 Xbox",
     "aliases": [
       "bo7",
@@ -1943,8 +1941,7 @@ window.JEUXSTASH_CATALOG = [
       "cod bo7"
     ],
     "low": 41.99,
-    "popularity": 90,
-    "oosDays": 3
+    "popularity": 90
   },
   {
     "name": "Halo Infinite Campaign",
@@ -2124,7 +2121,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 275850,
     "ig": "https://www.instant-gaming.com/fr/414-acheter-steam-no-man-s-sky-pc-mac-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=No%20Man%27s%20Sky",
-    "price": 15.99,
+    "price": 16,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2239,7 +2236,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "store": 9.49,
     "cover": "https://gaming-cdn.com/images/products/18808/616x353/r-e-p-o-pc-jeu-steam-cover.jpg",
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 6.16
   },
   {
@@ -2283,7 +2280,6 @@ window.JEUXSTASH_CATALOG = [
     "cover": "https://gaming-cdn.com/images/products/13288/616x353/remnant-2-pc-jeu-steam-europe-us-canada-cover.jpg",
     "low": 3.72,
     "steamPrice": 4.99,
-    "dropPct": 15,
     "isLow": true
   },
   {
@@ -2297,7 +2293,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 3280350,
     "ig": "https://www.instant-gaming.com/fr/13292-acheter-steam-death-stranding-2-on-the-beach-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Death%20Stranding%202",
-    "price": 44.06,
+    "price": 44.07,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2338,7 +2334,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/9408-acheter-steam-ace-combat-8-wings-of-theve-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Ace%20Combat%208%3A%20Wings%20of%20Theve",
-    "price": 45.87,
+    "price": 45.88,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2411,7 +2407,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/2670-acheter-steam-devil-may-cry-5-vergil-pc-jeu-steam-europe?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Devil%20May%20Cry%205",
-    "price": 7.24,
+    "price": 7.25,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2460,7 +2456,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/2207-acheter-steam-fallout-4-goty-edition-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Fallout%204%20GOTY%20Edition",
-    "price": 12.79,
+    "price": 12.8,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2482,7 +2478,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/932-acheter-steam-terraria-pc-mac-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Terraria",
-    "price": 6.92,
+    "price": 6.93,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2506,7 +2502,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/4229-acheter-steam-satisfactory-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Satisfactory",
-    "price": 24.21,
+    "price": 24.11,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2529,7 +2525,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/2157-acheter-steam-jeu-steam-factorio?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Factorio",
-    "price": 30.93,
+    "price": 30.94,
     "stock": "out",
     "platforms": [
       "pc"
@@ -2552,7 +2548,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/1437-acheter-steam-sid-meier-s-civilization-vi-pc-mac-jeu-steam-europe?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Sid%20Meier%27s%20Civilization%20VI",
-    "price": 6.07,
+    "price": 5.01,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2565,7 +2561,8 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 4.85,
     "store": 59.99,
-    "steamPrice": 5.99
+    "steamPrice": 5.99,
+    "dropPct": 17
   },
   {
     "name": "Persona 5 Royal",
@@ -2602,7 +2599,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/2675-acheter-steam-starfield-pc-jeu-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Starfield",
-    "price": 37.12,
+    "price": 37.13,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2652,7 +2649,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/857-acheter-steam-dark-souls-3-pc-jeu-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=DARK%20SOULS%20III",
-    "price": 24.42,
+    "price": 24.43,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2676,7 +2673,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/2364-acheter-steam-dark-souls-remastered-pc-jeu-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=DARK%20SOULS%20REMASTERED",
-    "price": 21.33,
+    "price": 19.41,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2688,7 +2685,8 @@ window.JEUXSTASH_CATALOG = [
       "ds1"
     ],
     "low": 16.31,
-    "store": 39.99
+    "store": 39.99,
+    "dropPct": 9
   },
   {
     "name": "Core Keeper",
@@ -2701,7 +2699,7 @@ window.JEUXSTASH_CATALOG = [
     "ig": "https://www.instant-gaming.com/fr/10564-acheter-steam-core-keeper-pc-jeu-steam-europe?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Core%20Keeper",
     "price": 7.03,
-    "stock": "ok",
+    "stock": "out",
     "platforms": [
       "pc"
     ],
@@ -2773,7 +2771,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/14129-acheter-steam-enshrouded-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Enshrouded",
-    "price": 39.68,
+    "price": 39.69,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2847,7 +2845,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/16993-acheter-steam-farming-simulator-25-pc-mac-jeu-steam-europe-us-canada?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Farming%20Simulator%2025",
-    "price": 15.99,
+    "price": 16,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -2881,7 +2879,7 @@ window.JEUXSTASH_CATALOG = [
       "raft"
     ],
     "store": 20.49,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 13.72
   },
   {
@@ -2954,7 +2952,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 19.99,
     "store": 28.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 7.82
   },
   {
@@ -2980,7 +2978,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 6.94,
     "store": 9.69,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 1.93
   },
   {
@@ -3006,7 +3004,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 3.61,
     "store": 9.69,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 1.93
   },
   {
@@ -3103,7 +3101,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 18,
     "store": 24.5,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 17.15
   },
   {
@@ -3128,7 +3126,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 18.79,
     "store": 28.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 14.49
   },
   {
@@ -3141,7 +3139,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/6329-acheter-steam-resident-evil-village-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Resident%20Evil%20Village",
-    "price": 7.57,
+    "price": 8.63,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -3154,8 +3152,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 7.44,
     "store": 39.99,
-    "steamPrice": 9.99,
-    "dropPct": 13
+    "steamPrice": 9.99
   },
   {
     "name": "Sifu",
@@ -3192,7 +3189,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/15968-acheter-steam-dying-light-2-stay-human-reloaded-edition-reloaded-edition-pc-jeu-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Dying%20Light%202%20Stay%20Human",
-    "price": 5.32,
+    "price": 5.33,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -3205,8 +3202,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 5.32,
     "store": 59.99,
-    "steamPrice": 5.99,
-    "isLow": true
+    "steamPrice": 5.99
   },
   {
     "name": "Control Ultimate Edition",
@@ -3243,7 +3239,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/3104-acheter-steam-yakuza-0-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Yakuza%200",
-    "price": 9.6,
+    "price": 9.61,
     "stock": "out",
     "platforms": [
       "pc"
@@ -3255,7 +3251,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 9,
     "store": 49.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 19.99
   },
   {
@@ -3329,7 +3325,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 9.73,
     "store": 39.99,
-    "oosDays": 16,
+    "oosDays": 17,
     "steamPrice": 7.19
   },
   {
@@ -3342,7 +3338,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/14063-acheter-steam-star-wars-jedi-survivor-pc-jeu-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=STAR%20WARS%20Jedi%3A%20Survivor",
-    "price": 36.48,
+    "price": 36.49,
     "stock": "out",
     "platforms": [
       "pc"
@@ -3354,7 +3350,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 34.19,
     "store": 69.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 10.49
   },
   {
@@ -3391,7 +3387,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/17007-acheter-steam-wuchang-fallen-feathers-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Wuchang%3A%20Fallen%20Feathers",
-    "price": 28.05,
+    "price": 28.06,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -3415,7 +3411,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/9827-acheter-steam-metal-gear-solid-delta-snake-eater-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=METAL%20GEAR%20SOLID%20%CE%94%3A%20SNAKE%20EATER",
-    "price": 39.79,
+    "price": 39.8,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -3464,7 +3460,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/18916-acheter-ea-app-f1-25-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=F1%2025",
-    "price": 46.4,
+    "price": 46.41,
     "stock": "out",
     "platforms": [
       "pc"
@@ -3476,7 +3472,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 43.49,
     "store": 49.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 29.99
   },
   {
@@ -3489,7 +3485,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/22947-acheter-ea-app-ea-sports-fc-26-the-world-s-game-edition-pc-ea-app?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=EA%20Sports%20FC%2026",
-    "price": 38.4,
+    "price": 38.41,
     "stock": "out",
     "platforms": [
       "pc"
@@ -3502,7 +3498,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 35.99,
     "store": 69.99,
-    "oosDays": 11
+    "oosDays": 12
   },
   {
     "name": "PAYDAY 3",
@@ -3514,7 +3510,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/6442-acheter-steam-payday-3-pc-jeu-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=PAYDAY%203",
-    "price": 14.07,
+    "price": 12.69,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -3524,10 +3520,11 @@ window.JEUXSTASH_CATALOG = [
     "aliases": [
       "payday 3"
     ],
-    "low": 14.07,
+    "low": 12.69,
     "store": 28.49,
     "steamPrice": 14.24,
-    "isLow": true
+    "isLow": true,
+    "dropPct": 10
   },
   {
     "name": "Hunt: Showdown 1896",
@@ -3565,7 +3562,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/18367-acheter-steam-the-elder-scrolls-iv-oblivion-remastered-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=The%20Elder%20Scrolls%20IV%3A%20Oblivion%20Remastered",
-    "price": 43.74,
+    "price": 43.75,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -3590,7 +3587,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/5680-acheter-battle-net-diablo-iv-pc-battle-net?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Diablo%20IV",
-    "price": 46.94,
+    "price": 46.95,
     "stock": "out",
     "platforms": [
       "pc"
@@ -3603,7 +3600,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 43.99,
     "store": 49.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 29.99
   },
   {
@@ -3640,7 +3637,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/6215-acheter-steam-the-last-of-us-part-ii-remastered-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=The%20Last%20of%20Us%20Part%20II",
-    "price": 25.49,
+    "price": 25.5,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -3701,7 +3698,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 22.61,
     "store": 29.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 4.49
   },
   {
@@ -3749,7 +3746,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 19.99,
     "store": 39.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 15.99
   },
   {
@@ -3762,7 +3759,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/5415-acheter-steam-don-t-starve-together-pc-mac-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Don%27t%20Starve%20Together",
-    "price": 6.92,
+    "price": 6.93,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -3798,7 +3795,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 7.39,
     "store": 29.99,
-    "oosDays": 27,
+    "oosDays": 28,
     "steamPrice": 7.49
   },
   {
@@ -3835,7 +3832,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/18599-acheter-steam-ninja-gaiden-4-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=NINJA%20GAIDEN%204",
-    "price": 35.21,
+    "price": 35.22,
     "stock": "out",
     "platforms": [
       "pc"
@@ -3848,7 +3845,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 33,
     "store": 69.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 34.99
   },
   {
@@ -3861,7 +3858,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/15228-acheter-steam-mass-effect-legendary-edition-legendary-edition-pc-jeu-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Mass%20Effect%20Legendary%20Edition",
-    "price": 24.54,
+    "price": 24.55,
     "stock": "out",
     "platforms": [
       "pc"
@@ -3874,7 +3871,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 23,
     "store": 59.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 5.99
   },
   {
@@ -3887,7 +3884,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/6367-acheter-steam-dragon-age-the-veilguard-pc-jeu-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Dragon%20Age%3A%20The%20Veilguard",
-    "price": 30.24,
+    "price": 30.25,
     "stock": "out",
     "platforms": [
       "pc"
@@ -3899,7 +3896,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 28.34,
     "store": 59.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 14.99
   },
   {
@@ -3912,7 +3909,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/9666-acheter-steam-returnal-pc-jeu-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Returnal",
-    "price": 15.99,
+    "price": 16,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -3973,7 +3970,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 20.45,
     "store": 59.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 5.99
   },
   {
@@ -3996,7 +3993,7 @@ window.JEUXSTASH_CATALOG = [
       "alan wake remastered"
     ],
     "low": 9.99,
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "Half-Life: Alyx",
@@ -4020,7 +4017,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "low": 42.31,
     "store": 57.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 14.49
   },
   {
@@ -4060,7 +4057,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/2155-acheter-steam-monster-hunter-world-pc-jeu-steam-europe?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Monster%20Hunter%3A%20World",
-    "price": 6.28,
+    "price": 6.29,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -4084,7 +4081,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/2709-acheter-steam-resident-evil-2-biohazard-re-2-pc-jeu-steam-europe?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Resident%20Evil%202",
-    "price": 6.28,
+    "price": 6.29,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -4096,8 +4093,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 883710,
     "low": 6.28,
     "store": 39.99,
-    "steamPrice": 7.99,
-    "isLow": true
+    "steamPrice": 7.99
   },
   {
     "name": "Resident Evil 3",
@@ -4109,7 +4105,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/5873-acheter-steam-resident-evil-3-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Resident%20Evil%203",
-    "price": 7.24,
+    "price": 7.25,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -4133,7 +4129,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/6460-acheter-steam-metro-exodus-steam-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Metro%20Exodus",
-    "price": 3.62,
+    "price": 3.51,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -4143,7 +4139,7 @@ window.JEUXSTASH_CATALOG = [
       "metro exodus"
     ],
     "steam": 412020,
-    "low": 3.62,
+    "low": 3.51,
     "store": 29.99,
     "steamPrice": 2.99,
     "isLow": true
@@ -4158,7 +4154,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/13087-acheter-steam-silent-hill-f-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Silent%20Hill%20f",
-    "price": 23.46,
+    "price": 23.47,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -4171,8 +4167,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 2947440,
     "low": 23.46,
     "store": 69.99,
-    "steamPrice": 19.59,
-    "isLow": true
+    "steamPrice": 19.59
   },
   {
     "name": "Elden Ring Nightreign",
@@ -4185,7 +4180,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/18294-acheter-steam-elden-ring-nightreign-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Elden%20Ring%20Nightreign",
-    "price": 31.9,
+    "price": 31.91,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -4209,7 +4204,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/13629-acheter-battle-net-call-of-duty-black-ops-6-pc-jeu-battle-net?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Call%20of%20Duty%3A%20Black%20Ops%206",
-    "price": 73.61,
+    "price": 73.63,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -4234,7 +4229,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/1857-acheter-ubisoft-connect-tom-clancy-s-rainbow-six-siege-ultimate-edition-pc-ubisoft-connect?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Tom%20Clancy%27s%20Rainbow%20Six%20Siege",
-    "price": 35.26,
+    "price": 35.27,
     "stock": "out",
     "platforms": [
       "pc"
@@ -4246,7 +4241,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "steam": 359550,
     "low": 33.05,
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "SnowRunner",
@@ -4282,7 +4277,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/14831-acheter-steam-little-nightmares-iii-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Little%20Nightmares%20III",
-    "price": 20.26,
+    "price": 20.27,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -4307,7 +4302,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/14345-acheter-steam-microsoft-flight-simulator-2024-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Microsoft%20Flight%20Simulator%202024",
-    "price": 58.99,
+    "price": 64.34,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -4319,8 +4314,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 2537590,
     "low": 48.06,
     "store": 79.99,
-    "steamPrice": 55.99,
-    "dropPct": 9
+    "steamPrice": 55.99
   },
   {
     "name": "Forza Motorsport",
@@ -4332,7 +4326,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/6842-acheter-xbox-series-x-s-forza-motorsport-pc-xbox-series-x-s-microsoft-store?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Forza%20Motorsport",
-    "price": 34.77,
+    "price": 34.99,
     "stock": "ok",
     "platforms": [
       "pc",
@@ -4404,8 +4398,8 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/8863-acheter-steam-cities-skylines-ii-pc-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Cities%3A%20Skylines%20II",
-    "price": 29.76,
-    "stock": "ok",
+    "price": 29.77,
+    "stock": "out",
     "platforms": [
       "pc"
     ],
@@ -4429,7 +4423,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/1003-acheter-steam-subnautica-pc-mac-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Subnautica",
-    "price": 7.46,
+    "price": 7.35,
     "stock": "ok",
     "platforms": [
       "pc"
@@ -4453,8 +4447,8 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/1230-acheter-steam-rust-pc-mac-jeu-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Rust",
-    "price": 23.78,
-    "stock": "out",
+    "price": 24,
+    "stock": "ok",
     "platforms": [
       "pc"
     ],
@@ -4465,8 +4459,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 252490,
     "low": 21.86,
     "store": 39.99,
-    "steamPrice": 19.99,
-    "oosDays": 4
+    "steamPrice": 19.99
   },
   {
     "name": "Garry's Mod",
@@ -4502,7 +4495,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/13496-acheter-steam-need-for-speed-unbound-pc-jeu-steam?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Need%20for%20Speed%20Unbound",
-    "price": 26.01,
+    "price": 26.02,
     "stock": "out",
     "platforms": [
       "pc"
@@ -4514,7 +4507,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 1846380,
     "low": 24.38,
     "store": 69.99,
-    "oosDays": 35,
+    "oosDays": 36,
     "steamPrice": 6.99
   },
   {
@@ -4540,7 +4533,7 @@ window.JEUXSTASH_CATALOG = [
     "steam": 3472040,
     "low": 13.29,
     "store": 69.99,
-    "oosDays": 35
+    "oosDays": 36
   },
   {
     "name": "FINAL FANTASY VII REBIRTH",
@@ -4705,7 +4698,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/13013-acheter-brotato-pc-jeu-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Brotato",
-    "price": 5,
+    "price": 5.01,
     "store": 4.99,
     "stock": "ok",
     "platforms": [
@@ -4742,7 +4735,7 @@ window.JEUXSTASH_CATALOG = [
       "rottr"
     ],
     "low": 3.69,
-    "oosDays": 15,
+    "oosDays": 16,
     "steamPrice": 2.99
   },
   {
@@ -4903,7 +4896,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/6791-acheter-days-gone-pc-jeu-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Days%20Gone",
-    "price": 11.19,
+    "price": 11.2,
     "store": 39.99,
     "stock": "ok",
     "platforms": [
@@ -4977,7 +4970,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/1028-acheter-7-days-to-die-pc-mac-jeu-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=7%20Days%20to%20Die",
-    "price": 15.89,
+    "price": 15.46,
     "store": 43.99,
     "stock": "ok",
     "platforms": [
@@ -4989,8 +4982,9 @@ window.JEUXSTASH_CATALOG = [
       "7dtd",
       "7 days"
     ],
-    "low": 15.5,
-    "steamPrice": 24.19
+    "low": 15.46,
+    "steamPrice": 24.19,
+    "isLow": true
   },
   {
     "name": "Manor Lords",
@@ -5002,7 +4996,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/8253-acheter-manor-lords-pc-jeu-steam-europe/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Manor%20Lords",
-    "price": 19.94,
+    "price": 19.95,
     "store": 39.99,
     "stock": "out",
     "platforms": [
@@ -5027,7 +5021,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/3393-acheter-dayz-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=DayZ",
-    "price": 27.73,
+    "price": 27.74,
     "store": 47.99,
     "stock": "ok",
     "platforms": [
@@ -5051,7 +5045,7 @@ window.JEUXSTASH_CATALOG = [
     ],
     "ig": "https://www.instant-gaming.com/fr/14205-acheter-phantom-blade-zero-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Phantom%20Blade%20Zero",
-    "price": 49.82,
+    "price": 49.83,
     "store": 69.99,
     "stock": "ok",
     "platforms": [
@@ -5100,7 +5094,7 @@ window.JEUXSTASH_CATALOG = [
     "release": "2027-02-04",
     "ig": "https://www.instant-gaming.com/fr/18889-acheter-metro-2039-pc-steam/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Metro%202039",
-    "price": 53.34,
+    "price": 53.35,
     "store": 69.99,
     "stock": "ok",
     "platforms": [
@@ -5128,7 +5122,7 @@ window.JEUXSTASH_CATALOG = [
     "release": "2027-02-23",
     "ig": "https://www.instant-gaming.com/fr/22985-acheter-fable-pc-xbox-series-x-s-microsoft-store/?igr=gamer-47bd4c",
     "gg": "https://gg.deals/games/?title=Fable",
-    "price": 52.27,
+    "price": 52.28,
     "store": 69.99,
     "pass": true,
     "stock": "ok",
@@ -5144,7 +5138,7 @@ window.JEUXSTASH_CATALOG = [
     "low": 48.99
   }
 ];
-window.JEUXSTASH_PRICES_UPDATED = "2026-12-29";
+window.JEUXSTASH_PRICES_UPDATED = "2026-12-30";
 
 /** Jeux à venir / précommandes (cat « coming » + vérification date de sortie non dépassée) */
 window.JEUXSTASH_COMING = {
